@@ -167,7 +167,7 @@ Interested in collaborating on Cloud/DevOps infrastructure, full-stack builds, o
 <a name="repository-directory"></a>
 <!-- REPO_DIRECTORY_START -->
 <details>
-<summary><b>📂 View Full Repository Directory & Architecture Matrix (19 Projects)</b></summary>
+<summary><b>📂 View Full Repository Directory & Architecture Matrix (20 Projects)</b></summary>
 
 <br/>
 
@@ -176,6 +176,7 @@ Interested in collaborating on Cloud/DevOps infrastructure, full-stack builds, o
 | ⚙️ **[AdityaPatra-dev](https://github.com/AdityaPatra-dev/AdityaPatra-dev)** | Personal GitHub profile configuration, automated multi-cloud telemetry engine, and CI/CD pipelines showcasing cloud & DevOps engineering. | `Python` `Devops` `Github Actions` | **Automated 🔄** |
 | 📦 **[DSA](https://github.com/AdityaPatra-dev/DSA)** | Automated DSA & Competitive Programming vault in C++ & C — Live tracking across LeetCode, Codeforces, CodeChef, HackerRank & HackerEarth with real-time dynamic heatmaps. | `Python` `Algorithms` `C` | **Active ⚡** |
 | 🌐 **[portfolio](https://github.com/AdityaPatra-dev/portfolio)** | Modern, responsive developer portfolio web application built with React, TypeScript, and Tailwind CSS, deployed on Firebase Hosting. | `TypeScript` `Firebase` `Frontend` | [**Live App**](https://adityapatradev.web.app) |
+| 📦 **[Repo-Tutor](https://github.com/AdityaPatra-dev/Repo-Tutor)** | Turn any GitHub repository into a guided, animated learning course with Manim, Remotion, Tree-sitter, and AI narration. | `TypeScript` | **Active ⚡** |
 | 📦 **[NetFreedom](https://github.com/AdityaPatra-dev/NetFreedom)** | Next-Generation Cross-Platform Privacy, Security & Multi-Mode Connectivity Platform | `Rust` | **Active ⚡** |
 | ⚡ **[Youtube_Download](https://github.com/AdityaPatra-dev/Youtube_Download)** | High-performance automated YouTube playlist downloader script leveraging PowerShell, yt-dlp, and ffmpeg for parallel media extraction. | `Python` `Automation` `Downloader` | **Complete ✅** |
 | 📦 **[Manhua-extractor](https://github.com/AdityaPatra-dev/Manhua-extractor)** | Universal Manga/Manhua downloader, offline WebP CBZ/PDF compiler & standalone Android app with OPDS, E-Ink slicer, and Mihon/Tachiyomi support. | `Python` `Android` `Chaquopy` | **Active ⚡** |
