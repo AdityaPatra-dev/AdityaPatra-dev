@@ -174,8 +174,8 @@ Interested in collaborating on Cloud/DevOps infrastructure, full-stack builds, o
 | Project | Highlights & Architecture | Tech Stack | Status / Demo |
 | :--- | :--- | :--- | :---: |
 | ⚙️ **[AdityaPatra-dev](https://github.com/AdityaPatra-dev/AdityaPatra-dev)** | Personal GitHub profile configuration, automated multi-cloud telemetry engine, and CI/CD pipelines showcasing cloud & DevOps engineering. | `Python` `Devops` `Github Actions` | **Automated 🔄** |
-| 🌐 **[portfolio](https://github.com/AdityaPatra-dev/portfolio)** | Modern, responsive developer portfolio web application built with React, TypeScript, and Tailwind CSS, deployed on Firebase Hosting. | `TypeScript` `Firebase` `Frontend` | [**Live App**](https://adityapatradev.web.app) |
 | 📦 **[DSA](https://github.com/AdityaPatra-dev/DSA)** | Automated DSA & Competitive Programming vault in C++ & C — Live tracking across LeetCode, Codeforces, CodeChef, HackerRank & HackerEarth with real-time dynamic heatmaps. | `Python` `Algorithms` `C` | **Active ⚡** |
+| 🌐 **[portfolio](https://github.com/AdityaPatra-dev/portfolio)** | Modern, responsive developer portfolio web application built with React, TypeScript, and Tailwind CSS, deployed on Firebase Hosting. | `TypeScript` `Firebase` `Frontend` | [**Live App**](https://adityapatradev.web.app) |
 | 📦 **[Repo-Tutor](https://github.com/AdityaPatra-dev/Repo-Tutor)** | Turn any GitHub repository into a guided, animated learning course with Manim, Remotion, Tree-sitter, and AI narration. | `TypeScript` | **Active ⚡** |
 | 📦 **[vizorise](https://github.com/AdityaPatra-dev/vizorise)** | vizorise repository. | `Python` | **Active ⚡** |
 | ⚡ **[Youtube_Download](https://github.com/AdityaPatra-dev/Youtube_Download)** | High-performance automated YouTube playlist downloader script leveraging PowerShell, yt-dlp, and ffmpeg for parallel media extraction. | `Python` `Automation` `Downloader` | **Complete ✅** |
